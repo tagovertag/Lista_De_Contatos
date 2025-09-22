@@ -1,0 +1,12 @@
+
+  {
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    // ... o resto do template do Vite
+  }
+}
+
